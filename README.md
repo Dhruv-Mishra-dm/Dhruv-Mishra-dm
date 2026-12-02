@@ -2,14 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-  <img src="./assets/banner-light.png" width="100%" alt="I build software and ML systems, and test them before I trust them.">
+  <img src="./assets/banner-light.png" width="100%" alt="Dhruv Mishra. I build software and ML systems, and test them before I trust them.">
 </picture>
 
-# Dhruv Mishra
-
-### AI engineering · Software development · B.Tech CSE (AI) at Medicaps University
-
-<p>I build LLM apps and ML systems, and I check that they do what they're supposed to before I trust them.</p>
+### B.Tech CSE (AI) at Medicaps University · Looking for AI and ML engineering internships
 
 <p>
 <a href="https://www.linkedin.com/in/dhruv-mishra-8008dm/">LinkedIn</a>
@@ -48,7 +44,7 @@ Cinema seat booking where two people can click the same seat at the same moment 
 
 ### [SAFETYBAND](https://github.com/Dhruv-Mishra-dm/VISIONGUARD---SAFETYBAND-)
 
-An ESP32 wearable for people caught in a disaster. It sends an SOS by SMS with GPS location, detects falls with an MPU6050, and switches to a LoRa beacon when there's no mobile network. National finalist at Hacksagon 2026 with Team VISIONGUARDS.
+An ESP32 wearable for people caught in a disaster. It sends an SOS by SMS with GPS location, detects falls with an MPU6050, and has a LoRa beacon mode for when there's no mobile network. National finalist at Hacksagon 2026 with Team VISIONGUARDS.
 
 ### Research: intrusion detection on UNSW-NB15
 
