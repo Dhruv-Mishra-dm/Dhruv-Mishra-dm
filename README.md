@@ -40,6 +40,11 @@ Most of what I build sits around a model: getting useful output from an LLM, che
 </tr>
 </table>
 
+## In progress
+
+**Sarthi** · Python, llama.cpp, Groq · private while I build it<br>
+A voice assistant for Windows that runs a 4B model on my own GPU. Conversation, memory and PC control run locally, and the cloud mostly gets coding requests. It controls the PC only through a small set of typed, validated tools, never a shell, and screen text, files and memories stay off the cloud by default. Two build phases are done so far: the local model picked exactly the right tool on 108 of 108 test prompts, and memory recall@3 is 96.7% on 30 test facts.
+
 ## Claims, tested
 
 <picture>
