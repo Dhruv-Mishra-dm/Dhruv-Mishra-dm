@@ -61,7 +61,7 @@ A voice assistant for Windows that runs a 4B model on my own GPU. Conversation, 
 ## Experience
 
 **DataAnnotation** · AI training, freelance, since March 2026. I review AI-generated code and rank model answers against detailed rubrics, and the rankings become preference data for RLHF.<br>
-**Medicaps University** · Student Placement Coordinator for the CSE (AI) batch of 2028, and head of the management team at the Advanced Studies Club.
+**Medicaps University** · Student Placement Coordinator for the CSE (AI) batch of 2027, and head of the management team at the Advanced Studies Club.
 
 <details>
 <summary><b>Hackathons</b></summary>
