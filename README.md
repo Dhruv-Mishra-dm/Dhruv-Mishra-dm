@@ -13,9 +13,9 @@ Most of what I build sits around a model: getting useful output from an LLM, che
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Dhruv-Mishra-dm/ledger-meeting-execution"><img src="./assets/proj-ledger.jpg" width="100%" alt="Ledger dashboard in demo mode"></a>
-<h3><a href="https://github.com/Dhruv-Mishra-dm/ledger-meeting-execution">Ledger</a></h3>
-<p>Meeting transcripts in, decisions and tasks out. An LLM extracts owners and deadlines with the transcript lines behind them, flags when a meeting contradicts an earlier decision, and nothing reaches GitHub Issues until a person approves it.</p>
-<p><code>Python</code> <code>FastAPI</code> <code>React</code> <code>61 tests</code></p>
+<h3><a href="https://github.com/Dhruv-Mishra-dm/ledger-meeting-execution">Ledger</a> · <a href="https://ledger-zcji.onrender.com">try it live</a></h3>
+<p>Meeting transcripts in, decisions and tasks out. An LLM extracts owners and deadlines with the transcript lines behind them, flags when a meeting contradicts an earlier decision, and nothing reaches GitHub Issues until a person approves it.<br><sub>The demo's first load can take a minute. Sign-in details are in the repo.</sub></p>
+<p><code>Python</code> <code>FastAPI</code> <code>React</code> <code>102 tests</code></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Dhruv-Mishra-dm/IMovies"><img src="./assets/proj-imovies.jpg" width="100%" alt="IMovies seat map"></a>
@@ -40,10 +40,17 @@ Most of what I build sits around a model: getting useful output from an LLM, che
 </tr>
 </table>
 
+## Open source
+
+Two pull requests to [ListenBrainz](https://listenbrainz.org/), MetaBrainz's open-source music project. Both are open.
+
+- [#4233](https://github.com/metabrainz/listenbrainz-server/pull/4233): the API returned song IDs it never saved, so feedback on those songs lost its details. I found it while testing the other fix.
+- [#4166](https://github.com/metabrainz/listenbrainz-server/pull/4166): a null JSON body causes a 500 error. The fix is one shared check, used in 12 backend files, that returns a 400 instead.
+
 ## In progress
 
 **Sarthi** · Python, llama.cpp, Groq · private while I build it<br>
-A voice assistant for Windows that runs a 4B model on my own GPU. Conversation, memory and PC control run locally, and the cloud mostly gets coding requests. It controls the PC only through a small set of typed, validated tools, never a shell, and screen text, files and memories stay off the cloud by default. Two build phases are done so far: the local model picked exactly the right tool on 108 of 108 test prompts, and memory recall@3 is 96.7% on 30 test facts.
+A voice assistant for Windows that runs a 4B model on my own GPU. Conversation, memory and PC control run locally, and the cloud mostly gets coding requests. It controls the PC only through a small set of typed, validated tools, never a shell, and screen text, files and memories stay off the cloud by default. It takes voice commands in English, Hindi and Hinglish. On written test prompts it picked the right tool in 266 of 280 runs (70 prompts, four times each), and memory recall@3 is 96.7% on 30 test facts.
 
 ## Claims, tested
 
@@ -60,7 +67,7 @@ A voice assistant for Windows that runs a 4B model on my own GPU. Conversation, 
 
 ## Experience
 
-**DataAnnotation** · AI training, freelance, since March 2026. I review AI-generated code and rank model answers against detailed rubrics, and the rankings become preference data for RLHF.<br>
+**DataAnnotation** · AI training, freelance, since March 2026, with 90+ tasks done. I review AI-generated code and rank model answers against detailed rubrics, and the rankings become preference data for RLHF.<br>
 **Medicaps University** · Student Placement Coordinator for the CSE (AI) batch of 2027, and head of the management team at the Advanced Studies Club.
 
 <details>
