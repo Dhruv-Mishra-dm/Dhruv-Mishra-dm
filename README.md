@@ -42,11 +42,11 @@ Most of what I build sits around a model: getting useful output from an LLM, che
 
 ## Open source
 
-Three pull requests, all open. Two fix bugs in [ListenBrainz](https://listenbrainz.org/), MetaBrainz's open-source music project. The third corrects the docs of [fullstack-audit](https://github.com/Kuldeeep18/fullstack-audit-skill), which looks for security holes in web apps.
+Three pull requests: one merged, two still open. Two fix bugs in [ListenBrainz](https://listenbrainz.org/), MetaBrainz's open-source music project. The third corrects the docs of [fullstack-audit](https://github.com/Kuldeeep18/fullstack-audit-skill), which looks for security holes in web apps.
 
 - [ListenBrainz #4233](https://github.com/metabrainz/listenbrainz-server/pull/4233): the API returned song IDs it never saved, so feedback on those songs lost its details. I found it while testing the other fix.
 - [ListenBrainz #4166](https://github.com/metabrainz/listenbrainz-server/pull/4166): a null JSON body causes a 500 error. The fix is one shared check, used in 12 backend files, that returns a 400 instead.
-- [fullstack-audit #189](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/189): the docs left out ASP.NET Core, which the tool supports, and listed category names its scanner doesn't use.
+- [fullstack-audit #189](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/189), merged: the docs left out ASP.NET Core, which the tool supports, and listed category names its scanner doesn't use.
 
 ## In progress
 
